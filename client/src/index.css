@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@keyframes blink-slow {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.45); }
+}
+@keyframes blink-medium {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.5); }
+}
+.animate-blink-slow {
+  animation: blink-slow 2.5s ease-in-out infinite;
+}
+.animate-blink-medium {
+  animation: blink-medium 1.2s ease-in-out infinite;
+}

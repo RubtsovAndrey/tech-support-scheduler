@@ -1,0 +1,39 @@
+# ── .NET ──
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+*.DotSettings.user
+*.csproj.user
+publish/
+
+# ── Node / Frontend ──
+client/node_modules/
+client/dist/
+
+# ── Credentials & secrets ──
+backend/credentials/
+appsettings.json
+appsettings.*.json
+!appsettings.json.example
+
+# ── IDE ──
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+Thumbs.db
+.DS_Store
+
+# ── Solver output (may contain employee names) ──
+solver_output.json
+
+# ── Logs ──
+*.log
+
+# ── Windsurf/Cascade ──
+.windsurf/

@@ -1,0 +1,16 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Port=3306;Database=tech_support_scheduler;User=root;Password=YOUR_MYSQL_PASSWORD;"
+  },
+  "GoogleSheets": {
+    "CredentialsPath": "credentials/credentials.json",
+    "SpreadsheetId": "YOUR_GOOGLE_SPREADSHEET_ID"
+  }
+}
